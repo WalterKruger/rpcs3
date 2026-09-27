@@ -386,6 +386,7 @@ enum class openxr_render_mode
 enum class xfloat_accuracy
 {
 	accurate,
+	extended,
 	approximate,
 	relaxed, // Approximate accuracy for only the "FCGT", "FNMS", "FREST" AND "FRSQEST" instructions
 	inaccurate
